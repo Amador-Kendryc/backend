@@ -3,6 +3,9 @@
  * Diseñado para alojar gratis en Render.com ($0/mes)
  */
 
+// Polyfill para WebSockets nativo requerido por Supabase JS SDK en Node
+global.WebSocket = require('ws');
+
 const express = require('express');
 const http = require('http');
 const { Server } = require('socket.io');
